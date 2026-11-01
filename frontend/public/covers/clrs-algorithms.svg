@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <!-- Spine 3D Highlight Gradient -->
+    <linearGradient id="spineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="35%" stop-color="rgba(255,255,255,0.05)"/>
+      <stop offset="70%" stop-color="rgba(0,0,0,0.2)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.6)"/>
+    </linearGradient>
+
+    <!-- Paper Texture Pattern -->
+    <pattern id="dotPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.05)"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Cover -->
+  <rect width="600" height="800" fill="url(#bgGrad)"/>
+  <rect width="600" height="800" fill="url(#dotPattern)"/>
+
+  <!-- Neo-Brutalist Frame -->
+  <rect x="20" y="20" width="560" height="760" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#EF4444" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+  <!-- Top Badge / Category -->
+  <g transform="translate(50, 60)">
+    <rect x="0" y="0" width="500" height="34" fill="#EF4444" stroke="#000" stroke-width="2.5"/>
+    <text x="250" y="23" font-family="'Courier New', monospace" font-size="13" font-weight="900" fill="#000000" text-anchor="middle" letter-spacing="2">
+      MIT PRESS STANDARD TEXTBOOK
+    </text>
+  </g>
+
+  <!-- Category Sub-tag -->
+  <text x="300" y="130" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#D1D5DB" text-anchor="middle" letter-spacing="3">
+    [ ALGORITHMS &amp; DATA STRUCTURES ]
+  </text>
+
+  <!-- Book Title (wrapped if needed) -->
+  <g transform="translate(60, 160)">
+    <text x="240" y="35" font-family="'Arial Black', Impact, sans-serif" font-size="34" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">
+             INTRODUCTION TO
+           </text>
+           <text x="240" y="80" font-family="'Arial Black', Impact, sans-serif" font-size="34" font-weight="900" fill="#EF4444" text-anchor="middle" letter-spacing="1">
+             ALGORITHMS
+           </text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="300" y="275" font-family="sans-serif" font-size="14" font-weight="600" fill="#D1D5DB" text-anchor="middle" letter-spacing="0.5">
+           Third Edition (CLRS Core Bible)
+         </text>
+
+  <!-- Center Decorative Illustration -->
+  
+        <!-- Famous CLRS Binary Search Tree & Recurrence Relation -->
+        <circle cx="300" cy="370" r="20" fill="#EF4444" stroke="#FFF" stroke-width="3"/>
+        <text x="300" y="376" font-family="monospace" font-size="15" font-weight="bold" fill="#FFF" text-anchor="middle">x</text>
+        <line x1="285" y1="385" x2="235" y2="425" stroke="#FFF" stroke-width="3"/>
+        <line x1="315" y1="385" x2="365" y2="425" stroke="#FFF" stroke-width="3"/>
+        <circle cx="230" cy="440" r="18" fill="#1E3A8A" stroke="#FFF" stroke-width="3"/>
+        <text x="230" y="446" font-family="monospace" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">&lt;x</text>
+        <circle cx="370" cy="440" r="18" fill="#1E3A8A" stroke="#FFF" stroke-width="3"/>
+        <text x="370" y="446" font-family="monospace" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">&#8805;x</text>
+        <text x="300" y="515" font-family="monospace" font-size="20" font-weight="900" fill="#FFF" text-anchor="middle">T(n) = 2T(n/2) + &#920;(n)</text>
+      
+
+  <!-- Bottom Divider Line -->
+  <line x1="80" y1="630" x2="520" y2="630" stroke="#EF4444" stroke-width="2.5"/>
+
+  <!-- Author Name -->
+  <text x="300" y="685" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">
+    CORMEN • LEISERSON • RIVEST • STEIN
+  </text>
+
+  <!-- Publisher / BookMyBook Verified Badge -->
+  <g transform="translate(190, 715)">
+    <rect x="0" y="0" width="220" height="26" fill="#000000" stroke="#EF4444" stroke-width="1.5"/>
+    <text x="110" y="17" font-family="'Courier New', monospace" font-size="10" font-weight="900" fill="#EF4444" text-anchor="middle" letter-spacing="1">
+      &#9733; BOOKMYBOOK VERIFIED &#9733;
+    </text>
+  </g>
+
+  <!-- 3D Book Spine Left Edge -->
+  <rect x="0" y="0" width="28" height="800" fill="url(#spineGrad)"/>
+  <line x1="28" y1="0" x2="28" y2="800" stroke="rgba(0,0,0,0.5)" stroke-width="2"/>
+</svg>

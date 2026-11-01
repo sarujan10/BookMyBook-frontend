@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#7A1C0A"/>
+      <stop offset="100%" stop-color="#9E2A2B"/>
+    </linearGradient>
+
+    <!-- Spine 3D Highlight Gradient -->
+    <linearGradient id="spineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="35%" stop-color="rgba(255,255,255,0.05)"/>
+      <stop offset="70%" stop-color="rgba(0,0,0,0.2)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.6)"/>
+    </linearGradient>
+
+    <!-- Paper Texture Pattern -->
+    <pattern id="dotPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.05)"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Cover -->
+  <rect width="600" height="800" fill="url(#bgGrad)"/>
+  <rect width="600" height="800" fill="url(#dotPattern)"/>
+
+  <!-- Neo-Brutalist Frame -->
+  <rect x="20" y="20" width="560" height="760" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#FFD700" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+  <!-- Top Badge / Category -->
+  <g transform="translate(50, 60)">
+    <rect x="0" y="0" width="500" height="34" fill="#FFD700" stroke="#000" stroke-width="2.5"/>
+    <text x="250" y="23" font-family="'Courier New', monospace" font-size="13" font-weight="900" fill="#000000" text-anchor="middle" letter-spacing="2">
+      HERITAGE COMICS SERIES
+    </text>
+  </g>
+
+  <!-- Category Sub-tag -->
+  <text x="300" y="130" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#D1D5DB" text-anchor="middle" letter-spacing="3">
+    [ INDIAN MYTHOLOGY &amp; COMICS ]
+  </text>
+
+  <!-- Book Title (wrapped if needed) -->
+  <g transform="translate(60, 160)">
+    <text x="240" y="55" font-family="'Arial Black', Impact, sans-serif" font-size="38" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">
+             MAHABHARATA
+           </text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="300" y="275" font-family="sans-serif" font-size="14" font-weight="600" fill="#D1D5DB" text-anchor="middle" letter-spacing="0.5">
+           Special Collector Edition in 3 Volumes
+         </text>
+
+  <!-- Center Decorative Illustration -->
+  
+        <!-- ACK Chariot Wheel & Bow -->
+        <circle cx="300" cy="420" r="95" fill="#4A0E17" stroke="#FFD700" stroke-width="8"/>
+        <circle cx="300" cy="420" r="30" fill="#FFD700" stroke="#000" stroke-width="4"/>
+        <line x1="300" y1="420" x2="390" y2="420" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="377.9422863405995" y2="465" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="345" y2="497.9422863405995" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="300" y2="510" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="255.00000000000003" y2="497.9422863405995" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="222.05771365940052" y2="465" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="210" y2="420" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="222.05771365940052" y2="375" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="254.99999999999994" y2="342.0577136594005" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="300" y2="330" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="345" y2="342.0577136594005" stroke="#FFD700" stroke-width="3"/><line x1="300" y1="420" x2="377.9422863405995" y2="374.99999999999994" stroke="#FFD700" stroke-width="3"/>
+      
+
+  <!-- Bottom Divider Line -->
+  <line x1="80" y1="630" x2="520" y2="630" stroke="#FFD700" stroke-width="2.5"/>
+
+  <!-- Author Name -->
+  <text x="300" y="685" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">
+    AMAR CHITRA KATHA
+  </text>
+
+  <!-- Publisher / BookMyBook Verified Badge -->
+  <g transform="translate(190, 715)">
+    <rect x="0" y="0" width="220" height="26" fill="#000000" stroke="#FFD700" stroke-width="1.5"/>
+    <text x="110" y="17" font-family="'Courier New', monospace" font-size="10" font-weight="900" fill="#FFD700" text-anchor="middle" letter-spacing="1">
+      &#9733; BOOKMYBOOK VERIFIED &#9733;
+    </text>
+  </g>
+
+  <!-- 3D Book Spine Left Edge -->
+  <rect x="0" y="0" width="28" height="800" fill="url(#spineGrad)"/>
+  <line x1="28" y1="0" x2="28" y2="800" stroke="rgba(0,0,0,0.5)" stroke-width="2"/>
+</svg>

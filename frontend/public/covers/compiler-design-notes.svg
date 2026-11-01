@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#F8F5EE"/>
+    </linearGradient>
+
+    <!-- Spine 3D Highlight Gradient -->
+    <linearGradient id="spineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="35%" stop-color="rgba(255,255,255,0.05)"/>
+      <stop offset="70%" stop-color="rgba(0,0,0,0.2)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.6)"/>
+    </linearGradient>
+
+    <!-- Paper Texture Pattern -->
+    <pattern id="dotPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(0,0,0,0.05)"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Cover -->
+  <rect width="600" height="800" fill="url(#bgGrad)"/>
+  <rect width="600" height="800" fill="url(#dotPattern)"/>
+
+  <!-- Neo-Brutalist Frame -->
+  <rect x="20" y="20" width="560" height="760" fill="none" stroke="#000000" stroke-width="4"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+  <!-- Top Badge / Category -->
+  <g transform="translate(50, 60)">
+    <rect x="0" y="0" width="500" height="34" fill="#D97706" stroke="#000" stroke-width="2.5"/>
+    <text x="250" y="23" font-family="'Courier New', monospace" font-size="13" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">
+      TOPPER SPIRAL NOTEBOOK
+    </text>
+  </g>
+
+  <!-- Category Sub-tag -->
+  <text x="300" y="130" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#4A4A4A" text-anchor="middle" letter-spacing="3">
+    [ HANDWRITTEN STUDY NOTES ]
+  </text>
+
+  <!-- Book Title (wrapped if needed) -->
+  <g transform="translate(60, 160)">
+    <text x="240" y="55" font-family="'Arial Black', Impact, sans-serif" font-size="38" font-weight="900" fill="#121212" text-anchor="middle" letter-spacing="1.5">
+             COMPILER DESIGN
+           </text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="300" y="275" font-family="sans-serif" font-size="14" font-weight="600" fill="#4A4A4A" text-anchor="middle" letter-spacing="0.5">
+           Lex/Yacc, LL(1) &amp; LALR Parsing Tables
+         </text>
+
+  <!-- Center Decorative Illustration -->
+  
+        <!-- Compiler Grammar Parse Tree -->
+        <rect x="180" y="330" width="240" height="190" fill="#FFF" stroke="#000" stroke-width="3"/>
+        <line x1="200" y1="330" x2="200" y2="520" stroke="#F87171" stroke-width="2"/>
+        <text x="300" y="370" font-family="monospace" font-size="20" font-weight="900" fill="#111" text-anchor="middle">E</text>
+        <line x1="290" y1="380" x2="240" y2="420" stroke="#333" stroke-width="2"/>
+        <line x1="300" y1="380" x2="300" y2="420" stroke="#333" stroke-width="2"/>
+        <line x1="310" y1="380" x2="360" y2="420" stroke="#333" stroke-width="2"/>
+        <text x="240" y="440" font-family="monospace" font-size="18" font-weight="bold" fill="#D97706" text-anchor="middle">E</text>
+        <text x="300" y="440" font-family="monospace" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">+</text>
+        <text x="360" y="440" font-family="monospace" font-size="18" font-weight="bold" fill="#2563EB" text-anchor="middle">T</text>
+        <rect x="220" y="470" width="160" height="28" fill="#FEF08A" stroke="#000" stroke-width="2"/>
+        <text x="300" y="489" font-family="monospace" font-size="12" font-weight="bold" fill="#000" text-anchor="middle">LALR(1) Parsing Table</text>
+      
+
+  <!-- Bottom Divider Line -->
+  <line x1="80" y1="630" x2="520" y2="630" stroke="#D97706" stroke-width="2.5"/>
+
+  <!-- Author Name -->
+  <text x="300" y="685" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#121212" text-anchor="middle" letter-spacing="2">
+    DIVYA KRISHNAN (SEMESTER RANK 1)
+  </text>
+
+  <!-- Publisher / BookMyBook Verified Badge -->
+  <g transform="translate(190, 715)">
+    <rect x="0" y="0" width="220" height="26" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <text x="110" y="17" font-family="'Courier New', monospace" font-size="10" font-weight="900" fill="#D97706" text-anchor="middle" letter-spacing="1">
+      &#9733; BOOKMYBOOK VERIFIED &#9733;
+    </text>
+  </g>
+
+  <!-- 3D Book Spine Left Edge -->
+  <rect x="0" y="0" width="28" height="800" fill="url(#spineGrad)"/>
+  <line x1="28" y1="0" x2="28" y2="800" stroke="rgba(0,0,0,0.5)" stroke-width="2"/>
+</svg>
